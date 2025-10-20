@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodie Website</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Foodie</h1>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle">☰</button>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h2>Your Favourite Food Delivered Hot & Fresh</h2>
+        <p>Healthy switcher chefs do all the prep work, like peeling, chopping & marinating so you can cook a fresh homemade dinner in just 15 minutes.</p>
+        <a href="#menu" class="btn">Order Now</a>
+      </div>
+      <div class="hero-image">
+        <img src="Asset/optional/farhad-ibrahimzade-LJ49dflDcH8-unsplash.jpg" alt="Food hero" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="about">
+    <div class="container about-inner">
+      <div class="about-image">
+        <img src="Asset/optional/ella-olsson-yb6bm_66JdK-unsplash.jpg" alt="About Food" />
+      </div>
+      <div class="about-text">
+        <h2>Food Is An Important Part Of A Balanced Diet</h2>
+        <p>The actualy assured me over every inhabitant, my first sight of the place was never to be forgotten. Some call it healthy, others call it delicious. Here, we call it both. Fresh, nutritious, and bursting with flavor!</p>
+        <a href="#menu" class="btn">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WORK ================= -->
+  <section id="work" class="work">
+    <div class="container">
+      <h2>How It Works</h2>
+      <div class="steps">
+        <div class="step">
+          <img src="Asset/optional/brenda-godinez_Zn_7FzoL1w-unsplash.jpg" alt="Pick meals" />
+          <h3>Pick Meals</h3>
+          <p>Choose meals from our diverse weekly menu — find the meals that match your mood.</p>
+        </div>
+        <div class="step">
+          <img src="Asset/optional/ryan-concepcion-w_z0RJCSBiE-unsplash.jpg" alt="Choose how often" />
+          <h3>Choose How Often</h3>
+          <p>Our team of chefs prepares your order fresh, exactly how you like it.</p>
+        </div>
+        <div class="step">
+          <img src="Asset/optional/george-zheng-0Kbjfwunink-unsplash.jpg" alt="Fast delivery" />
+          <h3>Fast Delivery</h3>
+          <p>Your freshly cooked meals arrive hot and ready at your door within minutes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MENU ================= -->
+  <section id="menu" class="menu">
+    <div class="container">
+      <h2>Explore Our Best Menu</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="Asset/menu/ella-olsson-KPDbRyFOTnE-unsplash.jpg" alt="Salad" />
+          <h3>Salad Mix</h3>
+          <p>Serve with French fries and a drink</p>
+          <span class="price">$12</span>
+        </div>
+        <div class="menu-item">
+          <img src="Asset/menu/louis-hansel-cdR6i9i4jwl-unsplash.jpg" alt="Pasta" />
+          <h3>Pasta Bowl</h3>
+          <p>Homemade sauce and fresh toppings</p>
+          <span class="price">$15</span>
+        </div>
+        <div class="menu-item">
+          <img src="Asset/menu/hermes-rivera-OzBL_eEg1mg-unsplash.jpg" alt="Noodles" />
+          <h3>Asian Noodles</h3>
+          <p>Spicy and tasty traditional Asian flavor</p>
+          <span class="price">$10</span>
+        </div>
+        <div class="menu-item">
+          <img src="Asset/menu/romain-briaux-G7eLKNp7iw-unsplash.jpg" alt="Seafood" />
+          <h3>Seafood Plate</h3>
+          <p>Mix of fish, shrimp, and greens</p>
+          <span class="price">$18</span>
+        </div>
+        <div class="menu-item">
+          <img src="Asset/menu/sebastian-coman-photography-Co-T6odt0es-unsplash.jpg" alt="Breakfast" />
+          <h3>Breakfast Set</h3>
+          <p>Eggs, toast, and veggies for the perfect start</p>
+          <span class="price">$9</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="contact">
+    <div class="container contact-inner">
+      <h2>Contact Us</h2>
+      <p><strong>Working Hours:</strong> Today 10:00 am – 7:00 pm</p>
+      <p><strong>Address:</strong> Poras Street No.07, Bogor</p>
+      <p><strong>Phone:</strong> (0251) 8376 674</p>
+      <a href="https://wa.me/6281234567890" target="_blank" class="btn">Chat via WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Follow us on:</p>
+      <div class="social-icons">
+        <img src="Asset/optional/tania-melnyczuk-xeTv9N2FjXA-unsplash.jpg" alt="Social Icon" />
+      </div>
+      <p>© 2023 All rights reserved by Foodie Team</p>
+    </div>
+  </footer>
+
+  <script>
+    // Simple toggle for mobile nav
+    const navBtn = document.querySelector(".nav-toggle");
+    const nav = document.querySelector(".main-nav");
+    navBtn.addEventListener("click", () => {
+      nav.classList.toggle("open");
+    });
+  </script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
